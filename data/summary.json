@@ -1,64 +1,64 @@
 {
-  "generatedAt": "2026-12-19T07:24:03.039Z",
+  "generatedAt": "2026-12-20T07:33:39.987Z",
   "trackedRepositories": 5,
-  "totalStars": 834445,
-  "totalForks": 181315,
-  "totalOpenPRs": 9686,
-  "totalStalePRs": 9079,
+  "totalStars": 834642,
+  "totalForks": 181345,
+  "totalOpenPRs": 9739,
+  "totalStalePRs": 9102,
   "totalStaleIssues": 16644,
-  "prsLast24h": 234,
-  "issuesLast24h": 89,
-  "commitsLast24h": 194,
+  "prsLast24h": 115,
+  "issuesLast24h": 51,
+  "commitsLast24h": 42,
   "repositories": [
     {
       "repository": "microsoft/vscode",
-      "stars": 194541,
-      "forks": 43464,
-      "openPRs": 3493,
-      "stalePRs": 3311,
-      "staleIssues": 5311,
+      "stars": 194585,
+      "forks": 43465,
+      "openPRs": 3513,
+      "stalePRs": 3319,
+      "staleIssues": 5310,
       "latestRelease": "1.151.1",
-      "daysSinceRelease": 0
+      "daysSinceRelease": 1
     },
     {
       "repository": "facebook/react",
-      "stars": 251502,
-      "forks": 51917,
+      "stars": 251537,
+      "forks": 51922,
       "openPRs": 846,
-      "stalePRs": 786,
-      "staleIssues": 755,
+      "stalePRs": 781,
+      "staleIssues": 756,
       "latestRelease": "v19.3.1",
-      "daysSinceRelease": 65
+      "daysSinceRelease": 66
     },
     {
       "repository": "nodejs/node",
-      "stars": 122602,
-      "forks": 37533,
-      "openPRs": 680,
-      "stalePRs": 579,
-      "staleIssues": 244,
+      "stars": 122625,
+      "forks": 37545,
+      "openPRs": 692,
+      "stalePRs": 590,
+      "staleIssues": 242,
       "latestRelease": "v27.0.0-alpha.0.4.0",
-      "daysSinceRelease": 1
+      "daysSinceRelease": 2
     },
     {
       "repository": "vercel/next.js",
-      "stars": 144059,
-      "forks": 32190,
-      "openPRs": 3133,
-      "stalePRs": 3006,
-      "staleIssues": 974,
+      "stars": 144073,
+      "forks": 32191,
+      "openPRs": 3149,
+      "stalePRs": 3014,
+      "staleIssues": 977,
       "latestRelease": "v16.5.3",
-      "daysSinceRelease": 1
+      "daysSinceRelease": 2
     },
     {
       "repository": "rust-lang/rust",
-      "stars": 121741,
-      "forks": 16211,
-      "openPRs": 1534,
-      "stalePRs": 1397,
-      "staleIssues": 9360,
+      "stars": 121822,
+      "forks": 16222,
+      "openPRs": 1539,
+      "stalePRs": 1398,
+      "staleIssues": 9359,
       "latestRelease": "1.100.1",
-      "daysSinceRelease": 21
+      "daysSinceRelease": 22
     }
   ]
 }
