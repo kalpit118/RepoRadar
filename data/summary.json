@@ -1,64 +1,64 @@
 {
-  "generatedAt": "2026-12-31T08:56:33.283Z",
+  "generatedAt": "2027-01-01T09:14:44.699Z",
   "trackedRepositories": 5,
-  "totalStars": 836246,
-  "totalForks": 181540,
-  "totalOpenPRs": 10070,
-  "totalStalePRs": 9517,
-  "totalStaleIssues": 16511,
-  "prsLast24h": 91,
-  "issuesLast24h": 79,
-  "commitsLast24h": 57,
+  "totalStars": 836581,
+  "totalForks": 181569,
+  "totalOpenPRs": 10016,
+  "totalStalePRs": 9489,
+  "totalStaleIssues": 16234,
+  "prsLast24h": 99,
+  "issuesLast24h": 45,
+  "commitsLast24h": 60,
   "repositories": [
     {
       "repository": "microsoft/vscode",
-      "stars": 194893,
-      "forks": 43552,
-      "openPRs": 3503,
-      "stalePRs": 3334,
-      "staleIssues": 5104,
+      "stars": 194961,
+      "forks": 43569,
+      "openPRs": 3423,
+      "stalePRs": 3287,
+      "staleIssues": 4845,
       "latestRelease": "1.151.1",
-      "daysSinceRelease": 12
-    },
-    {
-      "repository": "facebook/react",
-      "stars": 251747,
-      "forks": 51934,
-      "openPRs": 940,
-      "stalePRs": 853,
-      "staleIssues": 760,
-      "latestRelease": "v19.3.1",
-      "daysSinceRelease": 77
-    },
-    {
-      "repository": "nodejs/node",
-      "stars": 122825,
-      "forks": 37599,
-      "openPRs": 752,
-      "stalePRs": 652,
-      "staleIssues": 367,
-      "latestRelease": "v27.0.0-alpha.0.6.0",
-      "daysSinceRelease": 0
-    },
-    {
-      "repository": "vercel/next.js",
-      "stars": 144200,
-      "forks": 32181,
-      "openPRs": 3259,
-      "stalePRs": 3168,
-      "staleIssues": 971,
-      "latestRelease": "v16.5.3",
       "daysSinceRelease": 13
     },
     {
+      "repository": "facebook/react",
+      "stars": 251809,
+      "forks": 51937,
+      "openPRs": 958,
+      "stalePRs": 858,
+      "staleIssues": 775,
+      "latestRelease": "v19.3.1",
+      "daysSinceRelease": 78
+    },
+    {
+      "repository": "nodejs/node",
+      "stars": 122878,
+      "forks": 37602,
+      "openPRs": 750,
+      "stalePRs": 647,
+      "staleIssues": 331,
+      "latestRelease": "v27.0.0-alpha.0.6.0",
+      "daysSinceRelease": 1
+    },
+    {
+      "repository": "vercel/next.js",
+      "stars": 144239,
+      "forks": 32180,
+      "openPRs": 3270,
+      "stalePRs": 3185,
+      "staleIssues": 974,
+      "latestRelease": "v16.5.3",
+      "daysSinceRelease": 14
+    },
+    {
       "repository": "rust-lang/rust",
-      "stars": 122581,
-      "forks": 16274,
-      "openPRs": 1616,
-      "stalePRs": 1510,
+      "stars": 122694,
+      "forks": 16281,
+      "openPRs": 1615,
+      "stalePRs": 1512,
       "staleIssues": 9309,
       "latestRelease": "1.101.0",
-      "daysSinceRelease": 6
+      "daysSinceRelease": 7
     }
   ]
 }
